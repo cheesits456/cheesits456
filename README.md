@@ -50,6 +50,7 @@
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
+`[12/17 15:56]` <img alt="⭐" src="https://github.com/cheesits456/github-activity-readme/raw/master/icons/star.png" align="top" height="18"> Starred [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)  
 `[12/16 14:56]` <img alt="⭐" src="https://github.com/cheesits456/github-activity-readme/raw/master/icons/star.png" align="top" height="18"> Starred [christoffellis/galapagos](https://github.com/christoffellis/galapagos)  
 
 </details>
